@@ -1,0 +1,41 @@
+/* Write Your Own Story feature */
+.own-story-promo{display:flex;align-items:center;justify-content:space-between;gap:18px;border:1px solid rgba(255,94,140,.18)}
+.own-story-promo-copy{display:flex;align-items:center;gap:14px}
+.own-story-promo-copy h2{font-size:1.2rem}
+.own-story-promo-icon{width:54px;height:54px;flex:0 0 54px;display:grid;place-items:center;border-radius:17px;background:#fff0f5;font-size:1.8rem}
+.own-story-promo .muted{margin-top:6px}
+.own-field{display:flex;flex-direction:column;gap:7px;margin:18px 0}
+.own-field>span{font-family:var(--font-display);font-weight:600;font-size:1rem}
+.own-field>span b{color:var(--primary-d)}
+.own-field .input{width:100%;min-width:0}
+.own-story-textarea{min-height:300px;resize:vertical;line-height:1.7}
+.own-moral{min-height:90px;resize:vertical}
+.own-form-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:20px}
+.own-save-note{margin-top:12px}
+.own-story-shortcut{margin:0 0 16px}
+.own-list-head{gap:12px;flex-wrap:wrap}
+.own-story-list{display:grid;gap:12px;margin-top:18px}
+.own-story-item{display:flex;align-items:flex-start;gap:14px;padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--surface-2)}
+.own-story-item-icon{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;background:#fff0f5;border-radius:14px;font-size:1.4rem}
+.own-story-item-copy{flex:1;min-width:0}
+.own-story-item-copy h3{font-size:1.05rem;margin:7px 0}
+.own-story-item-copy p{color:var(--ink-soft);font-size:.9rem;margin:0 0 6px;overflow-wrap:anywhere}
+.own-story-item-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.own-delete{color:#b23a55!important}
+.own-empty{text-align:center;padding:34px 14px}
+.own-empty>span{font-size:3rem}
+.own-empty h3{margin:10px 0}
+.own-empty p{color:var(--ink-soft);margin-bottom:18px}
+.own-read-view h2{font-size:1.8rem;margin:14px 0 20px}
+.own-read-text{font-size:1.05rem;line-height:1.85}
+.own-read-text p{margin:0 0 1.1em;white-space:pre-wrap}
+.own-nav-btn{border-left:1px solid var(--line)}
+@media(max-width:620px){
+ .own-story-promo{align-items:stretch;flex-direction:column}
+ .own-story-promo>.btn{width:100%}
+ .own-story-item{flex-wrap:wrap}
+ .own-story-item-copy{flex-basis:calc(100% - 60px)}
+ .own-story-item-actions{width:100%;justify-content:flex-start;padding-left:58px}
+ .own-story-textarea{min-height:240px}
+ .own-list-head .btn{width:100%}
+}

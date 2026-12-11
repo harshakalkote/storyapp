@@ -1,5 +1,5 @@
 /* Katha Kids — Service Worker (offline-first shell caching) */
-const CACHE = 'kathakids-v4';
+const CACHE = 'kathakids-v5';
 const ASSETS = [
   './',
   './index.html',
@@ -11,6 +11,8 @@ const ASSETS = [
   './js/firebase-config.js',
   './js/firebase.js',
   './js/app.js',
+  './css/author.css',
+  './js/author.js',
   './manifest.webmanifest',
   './icons/icon.svg',
 ];
